@@ -1,0 +1,60 @@
+# FPGA Build Artifacts
+
+# Gowin EDA Tool outputs
+*.fs
+*.sty
+*.bak
+*.gprj
+*.gprj.user
+impl/
+impl/*
+*.rao
+*.rpt.txt
+*.log
+*.txt
+
+# Synthesis outputs
+*.vg
+*.vo
+*.json
+
+# Place and route
+*.pnr
+
+# Bitstream files
+*.bit
+
+# Simulation outputs
+*.vcd
+*.wlf
+*.vstf
+work/
+*.mif
+
+# Timing analysis
+*.sdf
+*.sta
+
+# IP core generated files
+ip/
+
+# Waveform files
+*.vcd
+*.ghw
+*.fst
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Build directories
+build/
+output/
